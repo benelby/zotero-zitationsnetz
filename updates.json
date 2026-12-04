@@ -1,0 +1,18 @@
+{
+    "addons":  {
+                   "zitationsnetz@ben-charles.local":  {
+                                                           "updates":  [
+                                                                           {
+                                                                               "version":  "1.2.0",
+                                                                               "update_link":  "https://raw.githubusercontent.com/benelby/zotero-zitationsnetz/main/zitationsnetz-1.2.0.xpi",
+                                                                               "update_hash":  "sha256:ca10b8987641d441a80435ce219f381183e2749c05d55277c9134cbfa4a6d125",
+                                                                               "applications":  {
+                                                                                                    "zotero":  {
+                                                                                                                   "strict_min_version":  "7.0"
+                                                                                                               }
+                                                                                                }
+                                                                           }
+                                                                       ]
+                                                       }
+               }
+}
